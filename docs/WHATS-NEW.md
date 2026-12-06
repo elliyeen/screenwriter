@@ -52,7 +52,7 @@ Plain-language notes on what you can do now. For every technical detail see [CHA
 - **Cleaner Settings and dialogs.** The values in Settings no longer break in the middle of a word, and the buttons at the bottom of dialogs are evenly spaced.
 
 ## Built, not switched on yet
-These are finished and tested but off in production until the owner and counsel approve them: agreements to read and accept (sign-up, recipients, and a pop-up for existing accounts), writer profiles, and changing your email address inside the app. See [LEGAL.md](LEGAL.md).
+These are finished and tested but off in production until they are approved: agreements to read and accept (sign-up, recipients, and a pop-up for existing accounts), writer profiles, and changing your email address inside the app.
 
 ## Earlier
 0.19 added writing without an account at `/try`, a save line under the title that tells the truth, a safe merge when two tabs edit, and a one-click export of all your data. See [CHANGELOG.md](../CHANGELOG.md) for 0.19 and earlier.
