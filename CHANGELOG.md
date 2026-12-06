@@ -1,5 +1,7 @@
 # Changelog
 
+> This repository is a public snapshot at 0.6.3. The live product at https://write.elliyeen.com runs 0.21.6; plain-language notes for everything since are in [docs/WHATS-NEW.md](docs/WHATS-NEW.md). The Free and Pro pricing page is built but **not live**; Screenwriter is still free during the private beta.
+
 ## 0.6.3
 - Screenplay columns set to the common industry numbers: character cue at 3.7", parenthetical at 3.1"; page number flush with the right margin
 - Added CLAUDE.md for Claude Code
