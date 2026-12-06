@@ -11,7 +11,7 @@ Plain-language notes on what you can do now. For every technical detail see [CHA
 - **Off until you turn it on.** Open **Options > Story review (beta)**. A **Story** tab appears (screenplays only).
 - **You type the facts; it checks them.** Add facts such as "Ann's age is 30", "Bob learns the secret", "the party happens at minute 100", or "the drive home is at least 10 minutes after the party". It lists where two facts disagree, or says "not established" when it cannot tell. For each one you choose **It is on purpose**, **Dismiss** or **Confirm**, and you can reopen it.
 - **It never touches your script.** It does not read your script, change it, give a score, or send anything anywhere. Facts and your choices stay in this browser, for each script. Guessing facts from your writing is not built.
-- This is a beta: it is small on purpose. See docs/STORY-REVIEW.md for what it can and cannot do.
+- This is a beta: it is small on purpose.
 
 ## A simpler home page (0.21.4)
 - The home page no longer has the **Explore the editor** button. **Start writing now** and **Make a free account** are still there.
