@@ -43,7 +43,7 @@ Plain-language notes on what you can do now. For every technical detail see [CHA
 - **Invited to you.** If someone sends you a script, it appears in your Studio under **Invited to you**. You are asked once what you do (writer, producer, director, publisher, lawyer, other). You can pick more than one.
 
 ## Writing and pages
-- **The Enter key now works on empty lines (0.20.2, 0.20.3).** Pressing Enter more than once adds empty lines that push your text down and can start a new page, in screenplays, books, research papers, podcast scripts and journals. One blank line still just separates paragraphs. A PDF never ends with blank pages. See [PAGINATION-KNOWN-ISSUES.md](PAGINATION-KNOWN-ISSUES.md) for what is and is not matched with other tools.
+- **The Enter key now works on empty lines (0.20.2, 0.20.3).** Pressing Enter more than once adds empty lines that push your text down and can start a new page, in screenplays, books, research papers, podcast scripts and journals. One blank line still just separates paragraphs. A PDF never ends with blank pages.
 - **Progress on your tiles.** Each tile shows one segment per milestone (Outline, First Draft, Second Draft, Final Draft) with a short label, instead of a percentage ring.
 
 ## Your account
